@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banking UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Available balance</h1>
+      <output id="balance" class="balance">₹0.00</output>
+      <form id="form">
+        <label for="amount">Amount (₹)</label>
+        <input id="amount" inputmode="decimal" autocomplete="off" placeholder="500" aria-describedby="message">
+        <div class="actions">
+          <button class="deposit" value="deposit">Deposit</button>
+          <button class="withdraw" value="withdraw">Withdraw</button>
+        </div>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Recent activity</h2>
+      <ul id="history"></ul>
+      <button id="reset" class="plain" type="button">Clear demo data</button>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
